@@ -13,7 +13,8 @@
         margin-right: auto;
         margin-top: 0px;
         margin-bottom: 0px;
-        padding: 0px
+        padding: 0px;
+        background-color: #f2efe9;
     }
 
     div {
@@ -110,6 +111,14 @@
         font-size: 12px;
     }
 
+    .buttonBarImgs {
+        filter: grayscale(100%) contrast(140%) brightness(95%) sepia(30%);
+    }
+
+    .buttonBarImgs:hover {
+        filter: grayscale(0%) contrast(100%) brightness(100%) sepia(0%);
+    }
+
     /*2. CORPO ENTRE HEADER E FOOTER, CONTÉM AS SIDE BARS*/
     /*2.1 MAIN WRAPPER. Contém left e right navbar*/
     .mainWrapper {
@@ -136,6 +145,14 @@
         font-size: 14px;
     }
 
+    .rightNavImgs {    
+        filter: grayscale(100%) contrast(140%) brightness(95%) sepia(30%);
+    }
+
+    .rightNavImgs:hover {
+        filter: grayscale(0%) contrast(100%) brightness(100%) sepia(0%);
+    }
+
     /*PÁGINA: INDEX/PRINCIPAL*/
     .textoDestacado {
         font-weight: bold;
@@ -159,6 +176,11 @@
         max-height: 114px;
         max-width: 98px;
         height: auto;
+        filter: grayscale(100%) contrast(140%) brightness(95%) sepia(30%);
+    }
+
+    .reviewImgs:hover {
+        filter: grayscale(0%) contrast(100%) brightness(100%) sepia(0%);
     }
 
     /*PÁGINA: RECOMENDAÇÕES*/
@@ -178,4 +200,9 @@
         height: auto; 
         width: 100%;
         padding-bottom: 25px;
+        filter: grayscale(100%) contrast(140%) brightness(95%) sepia(30%);
+    }
+
+    .imagemElementoListaWrapper:hover {
+        filter: grayscale(0%) contrast(100%) brightness(100%) sepia(0%);
     }

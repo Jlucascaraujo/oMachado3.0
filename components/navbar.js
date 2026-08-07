@@ -1,10 +1,10 @@
-class LeftNavBar extends HTMLElement {
+class Navbar extends HTMLElement {
     constructor() {
         super();
         this.attachShadow({ mode: 'open' });
     }
     connectedCallback() {
-        this.loadContentFromFile('leftNavBar.html');
+        this.loadContentFromFile('navbar.html');
     }
 
     async loadContentFromFile(components) {
@@ -23,4 +23,4 @@ class LeftNavBar extends HTMLElement {
 
 }
 
-customElements.define('left-nav-bar', LeftNavBar);
+customElements.define('navbar-template', Navbar);

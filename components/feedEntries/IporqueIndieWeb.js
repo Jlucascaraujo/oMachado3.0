@@ -1,10 +1,10 @@
-class RightNavBar extends HTMLElement {
+class PorqueIndieWeb extends HTMLElement {
     constructor() {
         super();
         this.attachShadow({ mode: 'open' });
     }
     connectedCallback() {
-        this.loadContentFromFile('rightNavBar.html');
+        this.loadContentFromFile('feedEntries/IporqueIndieWeb.html');
     }
 
     async loadContentFromFile(components) {
@@ -23,4 +23,4 @@ class RightNavBar extends HTMLElement {
 
 }
 
-customElements.define('right-nav-bar', RightNavBar);
+customElements.define('porque-indie-web-entry', PorqueIndieWeb);

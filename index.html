@@ -1,47 +1,36 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
-<head>
-    <!--METAS-->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Jogando O Machado 0.3</title>
-
-    <!--LINKS-->
-    <link rel="stylesheet" href="styles.css" type="text/css">
-    <link rel="me" href="https://github.com/Jlucascaraujo">
-
-    <!--SCRIPTS-->
-    <script src="script.js" defer></script>
-    <script src="components/header.js" defer></script>
-    <script src="components/buttonBar.js" defer></script>
-    <script src="components/navbar.js" defer></script>
-    <script src="components/footer.js" defer></script>
-    <script src="components/feedEntries/IporqueIndieWeb.js" defer></script>
-
-</head>
-
-<body>
-    <div class="headerWrapper">
-        <!--HEADER-->
-        <header-template></header-template>
-    </div>
-
-    <div class="mainWrapper">
-        <!--CENTRAL-->
+    <head>
+        <meta charset="utf-8">
+        <meta name="description" content="Blog & Portfólio de José Lucas">
+        <title>José Lucas, Programador & Professor de Inglês</title>
+        <link rel="icon" type="image/x-icon" href="">
+        <link rel="stylesheet" href="./styles.css">
+        <script src="./script.js"></script>
+    </head>
+    <body>
+        <header>
+            <h1 id="mainTitle">José Lucas, <span id="myProfessions">Programador & Professor de Inglês</span></h1>
+            <nav aria-labe="Menu Principal">
+                <ul>
+                    <li><a href="./home.html">Principal</a></li>
+                    <li><a href="./cerificados.html">Certificados</a></li>
+                    <li><a href="./contatos.html">Contato</a></li>
+                    <li><a href="./blog.html">Blog</a></li>
+                </ul>
+            </nav>
+        </header>
         <main>
-            <div>
-                <porque-indie-web-entry></porque-indie-web-entry>
-            </div>
+            <section>
+                <article>
+                    <h2>Sobre Mim</h2>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eos, sint. Est odio rerum quo voluptatem tenetur. Sit doloribus nostrum asperiores, esse necessitatibus voluptates vitae obcaecati eos quia! Quae, voluptatum provident.</p>
+                </article>
+            </section>
         </main>
-    </div>
-
-    <!--FOOTER-->
-    <div class="footerWrapper">
-        <footer-template></footer-template>
-    </div>
-
-</body>
-
+        <footer>
+            <h2>Direitos Autorais Reservados</h2>
+            <p>por José Lucas de Castro Araújo</p>
+        </footer>
+    </body>
 </html>

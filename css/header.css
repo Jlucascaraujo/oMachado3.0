@@ -1,0 +1,59 @@
+header {
+    background-color: #fee801;
+    border: 1px solid #00060e;
+    border-radius: 5px;
+    padding: 3vh;
+    margin-bottom: 3vh;
+    width: 90%;
+}
+
+#header-box {
+    box-sizing: border-box;
+    border: 1px solid #00060e;
+    width: 100%;
+    background-color: #6300ff;
+    border-radius: 5px;
+    padding: 1vh 1vh;
+}
+
+#mainTitle {
+    background-color: #fee801;
+    border: 1px solid #00060e;
+    border-radius: 5px;
+    padding: 1vh;
+    color: #00060e;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#myProfessionsSubTitle {
+    color: #6300ff;
+    font-size: 18px;
+}
+
+header li {
+    display: inline;
+    list-style-type: none;
+    background-color: #54c1e6;
+    margin-left: 0.1vh;
+    padding: .5vh;
+    border: 1px solid #00060e;
+    border-radius: 5px;
+}
+
+header a {
+    text-transform: uppercase;
+    font-size: larger;
+    font-weight: 900;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #00060e;
+    text-decoration: none;
+}
+
+header li:hover {
+    background-color: #00060e;
+    border-color: #fee801;
+}
+
+header a:hover {
+    color: #39c4b6;
+}
